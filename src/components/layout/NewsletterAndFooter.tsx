@@ -116,14 +116,16 @@ export function NewsletterAndFooter() {
             <p className="mt-4 text-xs sm:text-sm text-[#FAEAD9]/80 leading-relaxed">
               Curating authentic Indian handloom sarees from master weaving clusters in Varanasi, Kanchipuram, Yeola, and Chanderi for timeless bridal and festive wardrobes.
             </p>
-            <div className="mt-4 space-y-1.5 text-xs text-[#FAEAD9]/80">
-              <p className="flex items-center gap-2">
-                <MapPin className="w-3.5 h-3.5 text-[#CCA888] shrink-0" />
-                <span>Heritage Atelier, Kala Ghoda, Mumbai 400001</span>
+            <div className="mt-4 space-y-2 text-xs text-[#FAEAD9]/80">
+              <p className="flex items-start gap-2 leading-relaxed">
+                <MapPin className="w-3.5 h-3.5 text-[#CCA888] shrink-0 mt-0.5" />
+                <span>
+                  Ground Floor, Hajipur-Muzaffarpur Highway (NH 22), Near Sheet Basant Petrol Pump, Gorhia Chaman, Mile Stone: 23/7, Vaishali, Bihar - 844114
+                </span>
               </p>
               <p className="flex items-center gap-2">
                 <Phone className="w-3.5 h-3.5 text-[#CCA888] shrink-0" />
-                <span>+91 22 4890 1920 (Mon–Sat, 10 AM – 7 PM)</span>
+                <span>+91 88604 88004 (Mon–Sat, 10 AM – 7 PM)</span>
               </p>
               <p className="flex items-center gap-2">
                 <Mail className="w-3.5 h-3.5 text-[#CCA888] shrink-0" />

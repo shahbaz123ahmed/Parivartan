@@ -95,6 +95,7 @@ create table if not exists public.profiles (
   id uuid primary key references auth.users(id) on delete cascade,
   full_name text,
   phone text,
+  role text not null default 'customer' check (role in ('customer', 'admin')),
   created_at timestamptz not null default now(),
   updated_at timestamptz not null default now()
 );
@@ -153,6 +154,8 @@ create table if not exists public.orders (
   razorpay_order_id text,
   razorpay_payment_id text,
   razorpay_signature text,
+  courier_name text,
+  tracking_number text,
   notes text,
   created_at timestamptz not null default now(),
   updated_at timestamptz not null default now()

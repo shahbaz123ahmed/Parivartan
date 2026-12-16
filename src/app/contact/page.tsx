@@ -63,12 +63,12 @@ export default function ContactPage() {
             <div className="flex items-start gap-3">
               <MapPin className="w-4 h-4 text-[#CCA888] shrink-0 mt-1" />
               <p>
-                14 Heritage Courtyard, Kala Ghoda, Fort, Mumbai, Maharashtra 400001
+                Ground Floor, Hajipur-Muzaffarpur Highway (NH 22), Near Sheet Basant Petrol Pump, Gorhia Chaman, Mile Stone: 23/7, Vaishali, Bihar - 844114
               </p>
             </div>
             <div className="flex items-start gap-3">
               <Phone className="w-4 h-4 text-[#CCA888] shrink-0 mt-1" />
-              <p>+91 22 4890 1920</p>
+              <p>+91 88604 88004</p>
             </div>
             <div className="flex items-start gap-3">
               <Mail className="w-4 h-4 text-[#CCA888] shrink-0 mt-1" />
