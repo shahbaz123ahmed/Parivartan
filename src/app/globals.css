@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-burgundy: #500E14;
+  --color-burgundy-dark: #3B090E;
+  --color-ivory: #FBF4E8;
+  --color-champagne: #CCA888;
+  --color-beige: #F2E0CC;
+  --color-espresso: #240F07;
+  --color-bronze: #A57554;
+  --color-surface: #FAEAD9;
+  --color-softwhite: #FFFBF0;
+
+  --font-serif: var(--font-cormorant), "Cormorant Garamond", Georgia, serif;
+  --font-sans: var(--font-lato), "Lato", system-ui, -apple-system, sans-serif;
+}
+
+:root {
+  --background: #FBF4E8;
+  --foreground: #240F07;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #FBF4E8;
+  color: #240F07;
+  font-family: var(--font-lato), "Lato", system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, .font-serif-display {
+  font-family: var(--font-cormorant), "Cormorant Garamond", Georgia, serif;
+}
+
+/* Custom subtle scrollbars */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Subtle selection colour */
+::selection {
+  background-color: #500E14;
+  color: #FFFBF0;
+}
