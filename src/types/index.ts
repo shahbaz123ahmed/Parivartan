@@ -64,6 +64,8 @@ export interface Product {
   categorySlug: string;
   categoryName: string;
   fabric: string;
+  weave?: string;
+  work?: string;
   occasions: string[];
   price: number;
   originalPrice: number;
@@ -144,12 +146,15 @@ export interface OrderRecord {
 export interface ProductFilterParams {
   category?: string;
   fabric?: string;
+  weave?: string;
+  work?: string;
   occasion?: string;
   color?: string;
+  availability?: "all" | "in-stock" | "low-stock";
   minPrice?: number;
   maxPrice?: number;
   search?: string;
-  sort?: "popularity" | "newest" | "price-asc" | "price-desc";
+  sort?: "popularity" | "newest" | "price-asc" | "price-desc" | "discount-desc";
   page?: number;
   pageSize?: number;
 }

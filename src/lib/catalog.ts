@@ -123,6 +123,8 @@ export async function getProducts(filters: ProductFilterParams = {}): Promise<{
             categorySlug: row.category?.slug || "silk-sarees",
             categoryName: row.category?.name || "Silk Sarees",
             fabric: row.fabric,
+            weave: row.weave || undefined,
+            work: row.work || undefined,
             occasions: row.occasions || [],
             price: Number(row.price),
             originalPrice: Number(row.original_price),
@@ -180,6 +182,16 @@ export async function getProducts(filters: ProductFilterParams = {}): Promise<{
       (p) => p.fabric.toLowerCase() === filters.fabric!.toLowerCase()
     );
   }
+  if (filters.weave && filters.weave !== "all") {
+    filtered = filtered.filter(
+      (p) => (p.weave || "").toLowerCase() === filters.weave!.toLowerCase()
+    );
+  }
+  if (filters.work && filters.work !== "all") {
+    filtered = filtered.filter(
+      (p) => (p.work || "").toLowerCase() === filters.work!.toLowerCase()
+    );
+  }
   if (filters.occasion && filters.occasion !== "all") {
     filtered = filtered.filter((p) =>
       p.occasions.includes(filters.occasion!.toLowerCase())
@@ -189,6 +201,11 @@ export async function getProducts(filters: ProductFilterParams = {}): Promise<{
     filtered = filtered.filter((p) =>
       p.colorName.toLowerCase().includes(filters.color!.toLowerCase())
     );
+  }
+  if (filters.availability === "in-stock") {
+    filtered = filtered.filter((p) => p.stock > 0);
+  } else if (filters.availability === "low-stock") {
+    filtered = filtered.filter((p) => p.stock > 0 && p.stock <= 7);
   }
   if (typeof filters.minPrice === "number") {
     filtered = filtered.filter((p) => p.price >= filters.minPrice!);
@@ -214,6 +231,9 @@ export async function getProducts(filters: ProductFilterParams = {}): Promise<{
       break;
     case "price-desc":
       filtered.sort((a, b) => b.price - a.price);
+      break;
+    case "discount-desc":
+      filtered.sort((a, b) => b.discountPercent - a.discountPercent);
       break;
     case "newest":
       filtered.sort(

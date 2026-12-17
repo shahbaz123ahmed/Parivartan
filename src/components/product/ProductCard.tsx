@@ -34,14 +34,15 @@ export function ProductCard({
       transition={{ duration: 0.35, delay: Math.min(index * 0.05, 0.25) }}
       className="group flex flex-col bg-[#FFFBF0] border border-[#CCA888]/35 rounded-sm overflow-hidden transition-colors duration-300 hover:border-[#CCA888]"
     >
-      {/* Image area */}
-      <div className="relative aspect-[4/4.3] w-full overflow-hidden bg-[#F2E0CC]">
+      {/* Image area (consistent 3:4 luxury saree proportion) */}
+      <div className="relative aspect-[3/4] w-full overflow-hidden bg-[#F2E0CC]">
         <Link href={`/products/${product.slug}`} className="block w-full h-full">
           <LuxuryImage
             asset={product.images[0]}
+            fill
             className="w-full h-full"
-            imgClassName="transition-transform duration-500 ease-out group-hover:scale-105"
-            sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 25vw"
+            imgClassName="object-cover object-top transition-transform duration-500 ease-out group-hover:scale-105"
+            sizes="(max-width: 640px) 50vw, (max-width: 1024px) 50vw, 33vw"
           />
         </Link>
 

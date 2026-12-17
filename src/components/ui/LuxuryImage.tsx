@@ -69,55 +69,76 @@ export function LuxuryImage({
   asset,
   className,
   imgClassName,
-  sizes = "(max-width: 768px) 100vw, 33vw",
+  sizes = "(max-width: 768px) 50vw, 33vw",
   priority = false,
   compactPlaceholder = false,
   fill = false,
 }: LuxuryImageProps) {
-  const [hasError, setHasError] = useState(false);
-  const resolvedUrl =
-    asset.localSrc ||
-    resolveCloudinaryImageUrl(asset, {
-      width: asset.width,
-      quality: "auto",
-      format: "auto",
-    });
+  const [failedSrc, setFailedSrc] = useState<string | null>(null);
+  const [loadedSrc, setLoadedSrc] = useState<string | null>(null);
 
+  const cloudinaryUrl = resolveCloudinaryImageUrl(asset, {
+    width: asset.width,
+    quality: "auto",
+    format: "auto",
+  });
+
+  // Prefer Cloudinary URL when configured & healthy; fall back to localSrc if present
+  const resolvedUrl =
+    cloudinaryUrl && failedSrc !== cloudinaryUrl
+      ? cloudinaryUrl
+      : asset.localSrc || null;
+
+  const hasError = Boolean(resolvedUrl && failedSrc === resolvedUrl);
+  const isLoaded = Boolean(resolvedUrl && loadedSrc === resolvedUrl);
   const tone = TONE_STYLES[asset.placeholderTone ?? "ivory"];
 
   if (resolvedUrl && !hasError) {
-    if (fill) {
-      return (
-        <div className={cn("relative overflow-hidden", className)}>
+    return (
+      <div className={cn("relative overflow-hidden bg-[#F2E0CC]", className)}>
+        {!isLoaded && (
+          <div
+            aria-hidden="true"
+            className="absolute inset-0 bg-gradient-to-br from-[#F2E0CC] via-[#FAEAD9] to-[#F2E0CC] animate-pulse"
+          />
+        )}
+        {fill ? (
           <Image
             src={resolvedUrl}
             alt={asset.alt}
             fill
             sizes={sizes}
             priority={priority}
-            onError={() => setHasError(true)}
-            className={cn("object-cover", imgClassName)}
+            onLoad={() => setLoadedSrc(resolvedUrl)}
+            onError={() => setFailedSrc(resolvedUrl)}
+            className={cn(
+              "object-cover transition-opacity duration-300",
+              isLoaded ? "opacity-100" : "opacity-0",
+              imgClassName
+            )}
           />
-        </div>
-      );
-    }
-
-    return (
-      <div className={cn("relative overflow-hidden", className)}>
-        <Image
-          src={resolvedUrl}
-          alt={asset.alt}
-          width={asset.width}
-          height={asset.height}
-          sizes={sizes}
-          priority={priority}
-          onError={() => setHasError(true)}
-          className={cn("w-full h-full object-cover", imgClassName)}
-        />
+        ) : (
+          <Image
+            src={resolvedUrl}
+            alt={asset.alt}
+            width={asset.width}
+            height={asset.height}
+            sizes={sizes}
+            priority={priority}
+            onLoad={() => setLoadedSrc(resolvedUrl)}
+            onError={() => setFailedSrc(resolvedUrl)}
+            className={cn(
+              "w-full h-full object-cover transition-opacity duration-300",
+              isLoaded ? "opacity-100" : "opacity-0",
+              imgClassName
+            )}
+          />
+        )}
       </div>
     );
   }
 
+  // Clean editorial fallback — never renders raw Cloudinary URLs or public IDs over cards
   return (
     <div
       className={cn(
@@ -128,7 +149,6 @@ export function LuxuryImage({
       role="img"
       aria-label={asset.alt}
     >
-      {/* Subtle woven zari frame */}
       <div
         className={cn(
           "absolute inset-2 border pointer-events-none",
@@ -138,26 +158,26 @@ export function LuxuryImage({
       <div className="relative z-10 flex flex-col items-center justify-center px-3 py-2">
         <BrandLotusIcon
           className={cn(
-            compactPlaceholder ? "w-6 h-6 mb-1 opacity-85" : "w-10 h-10 mb-2 opacity-90"
+            compactPlaceholder ? "w-6 h-6 mb-1 opacity-85" : "w-9 h-9 mb-1.5 opacity-90"
           )}
         />
         <span
           className={cn(
-            "font-serif font-medium leading-tight tracking-wide",
+            "font-serif font-medium leading-tight tracking-wide line-clamp-2",
             compactPlaceholder ? "text-xs" : "text-sm sm:text-base",
             tone.text
           )}
         >
-          {asset.placeholderTitle || asset.alt}
+          {asset.placeholderTitle || "Parivartan Handloom"}
         </span>
-        {!compactPlaceholder && asset.placeholderSubtitle && (
+        {!compactPlaceholder && (
           <span
             className={cn(
-              "mt-1 text-[10px] sm:text-[11px] tracking-wider uppercase opacity-80 max-w-[90%] truncate",
+              "mt-1 text-[10px] tracking-[0.16em] uppercase opacity-75",
               tone.accent
             )}
           >
-            {asset.placeholderSubtitle}
+            Parivartan Atelier
           </span>
         )}
       </div>

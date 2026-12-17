@@ -626,3 +626,158 @@ export const PRODUCT_MEDIA_MAP: Record<string, CloudinaryMediaAsset[]> = {
     },
   ],
 };
+
+/**
+ * SAREES BY FABRIC MEGA-MENU MEDIA
+ * Uses existing Cloudinary product public IDs from PRODUCT_MEDIA_MAP,
+ * with local hero/editorial fallbacks when Cloudinary env vars are not yet set.
+ */
+export interface FabricMenuItemMedia {
+  name: string;
+  href: string;
+  subtitle: string;
+  image: CloudinaryMediaAsset;
+}
+
+export const FABRIC_MEGA_MENU_FEATURED: {
+  title: string;
+  subtitle: string;
+  image: CloudinaryMediaAsset;
+} = {
+  title: "Banarasi Katan Silk",
+  subtitle: "Handwoven Elegance",
+  image: {
+    publicId: PRODUCT_MEDIA_MAP["pure-kanjivaram-silk-saree"][0].publicId,
+    url: PRODUCT_MEDIA_MAP["pure-kanjivaram-silk-saree"][0].url,
+    localSrc: "/images/hero/Handwoven Banarasi Legacy.jpg",
+    alt: "Model draped in an emerald green handwoven Banarasi silk saree",
+    width: 640,
+    height: 800,
+    placeholderTitle: "Banarasi Katan Silk",
+    placeholderSubtitle: "Handwoven Elegance",
+    placeholderTone: "emerald",
+  },
+};
+
+export const FABRIC_MEGA_MENU_ITEMS: FabricMenuItemMedia[] = [
+  {
+    name: "Banarasi Katan Silk",
+    href: `/collections?fabric=${encodeURIComponent("Banarasi Katan Silk")}`,
+    subtitle: "Varanasi Zari Brocade",
+    image: {
+      publicId: PRODUCT_MEDIA_MAP["royal-banarasi-saree"][0].publicId,
+      url: PRODUCT_MEDIA_MAP["royal-banarasi-saree"][0].url,
+      localSrc: "/images/hero/Regal Maroon Saree Portrait (1).png",
+      alt: "Banarasi Katan Silk weave texture",
+      width: 160,
+      height: 160,
+      placeholderTitle: "Banarasi Katan",
+      placeholderTone: "burgundy",
+    },
+  },
+  {
+    name: "Kanjivaram Silk",
+    href: `/collections?fabric=${encodeURIComponent("Kanjivaram Silk")}`,
+    subtitle: "Korvai Temple Borders",
+    image: {
+      publicId: PRODUCT_MEDIA_MAP["pure-kanjivaram-silk-saree"][0].publicId,
+      url: PRODUCT_MEDIA_MAP["pure-kanjivaram-silk-saree"][0].url,
+      localSrc: "/images/hero/Handwoven Banarasi Legacy.jpg",
+      alt: "Kanjivaram Silk weave texture",
+      width: 160,
+      height: 160,
+      placeholderTitle: "Kanjivaram",
+      placeholderTone: "emerald",
+    },
+  },
+  {
+    name: "Silk Organza",
+    href: `/collections?fabric=${encodeURIComponent("Silk Organza")}`,
+    subtitle: "Sheer Festive Couture",
+    image: {
+      publicId: PRODUCT_MEDIA_MAP["designer-embroidery-saree"][0].publicId,
+      url: PRODUCT_MEDIA_MAP["designer-embroidery-saree"][0].url,
+      localSrc: "/images/hero/Every Shade of Celebration.jpg",
+      alt: "Silk Organza texture",
+      width: 160,
+      height: 160,
+      placeholderTitle: "Silk Organza",
+      placeholderTone: "rose",
+    },
+  },
+  {
+    name: "Chanderi Silk",
+    href: `/collections?fabric=${encodeURIComponent("Chanderi Silk")}`,
+    subtitle: "Luminous Asharfi Buti",
+    image: {
+      publicId: PRODUCT_MEDIA_MAP["ivory-chanderi-silk-saree"][0].publicId,
+      url: PRODUCT_MEDIA_MAP["ivory-chanderi-silk-saree"][0].url,
+      localSrc: "/images/hero/Ivory Saree by the Palace Arches.png",
+      alt: "Chanderi Silk texture",
+      width: 160,
+      height: 160,
+      placeholderTitle: "Chanderi",
+      placeholderTone: "gold",
+    },
+  },
+  {
+    name: "Gajji Silk",
+    href: `/collections?fabric=${encodeURIComponent("Gajji Silk")}`,
+    subtitle: "Supple Satin-Silk Drape",
+    image: {
+      publicId: PRODUCT_MEDIA_MAP["organza-floral-festive-saree"][0].publicId,
+      url: PRODUCT_MEDIA_MAP["organza-floral-festive-saree"][0].url,
+      localSrc: "/images/hero/Regal Maroon Saree in a Palace Setting.png",
+      alt: "Gajji Silk texture",
+      width: 160,
+      height: 160,
+      placeholderTitle: "Gajji Silk",
+      placeholderTone: "rose",
+    },
+  },
+  {
+    name: "Tissue Silk",
+    href: `/collections?fabric=${encodeURIComponent("Tissue Silk")}`,
+    subtitle: "Metallic Zari Sheen",
+    image: {
+      publicId: PRODUCT_MEDIA_MAP["ivory-chanderi-silk-saree"][1].publicId,
+      url: PRODUCT_MEDIA_MAP["ivory-chanderi-silk-saree"][1].url,
+      localSrc: "/images/hero/Ivory Saree by the Palace Arches.png",
+      alt: "Tissue Silk texture",
+      width: 160,
+      height: 160,
+      placeholderTitle: "Tissue Silk",
+      placeholderTone: "ivory",
+    },
+  },
+  {
+    name: "Maheshwari Cotton Silk",
+    href: `/collections?fabric=${encodeURIComponent("Maheshwari Cotton Silk")}`,
+    subtitle: "Reversible Narmada Border",
+    image: {
+      publicId: PRODUCT_MEDIA_MAP["maheshwari-cotton-silk-daily"][0].publicId,
+      url: PRODUCT_MEDIA_MAP["maheshwari-cotton-silk-daily"][0].url,
+      localSrc: "/images/hero/Every Shade of Celebration.jpg",
+      alt: "Maheshwari Cotton Silk texture",
+      width: 160,
+      height: 160,
+      placeholderTitle: "Maheshwari",
+      placeholderTone: "navy",
+    },
+  },
+  {
+    name: "Pure Linen",
+    href: `/collections?fabric=${encodeURIComponent("Pure Linen")}`,
+    subtitle: "Handspun Copper Zari",
+    image: {
+      publicId: PRODUCT_MEDIA_MAP["linen-zari-everyday-saree"][0].publicId,
+      url: PRODUCT_MEDIA_MAP["linen-zari-everyday-saree"][0].url,
+      localSrc: "/images/hero/Regal Maroon Saree in a Palace Setting.png",
+      alt: "Pure Linen texture",
+      width: 160,
+      height: 160,
+      placeholderTitle: "Pure Linen",
+      placeholderTone: "bronze",
+    },
+  },
+];

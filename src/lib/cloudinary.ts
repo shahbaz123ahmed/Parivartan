@@ -21,17 +21,49 @@ export interface CloudinaryTransformOptions {
   format?: "auto" | "webp" | "avif";
 }
 
+function normalizeCloudinarySecureUrl(raw: string): string | null {
+  const trimmed = raw.trim();
+  if (!trimmed) return null;
+
+  if (trimmed.startsWith("http://res.cloudinary.com/")) {
+    return trimmed.replace("http://", "https://");
+  }
+  if (trimmed.startsWith("https://res.cloudinary.com/")) {
+    return trimmed;
+  }
+  return null;
+}
+
+function extractPublicIdIfUrl(publicId: string): string {
+  const normalized = normalizeCloudinarySecureUrl(publicId);
+  if (!normalized) return publicId.replace(/^\/+/, "");
+  const uploadIdx = normalized.indexOf("/image/upload/");
+  if (uploadIdx === -1) return publicId.replace(/^\/+/, "");
+  const afterUpload = normalized.slice(uploadIdx + "/image/upload/".length);
+  // Strip optional version prefix like v1712345678/
+  return afterUpload.replace(/^v\d+\//, "").replace(/^\/+/, "");
+}
+
 /**
  * Resolves a Cloudinary URL for a centralised media asset.
- * Returns null when Cloudinary is not yet configured and no direct url is present,
- * allowing LuxuryImage to render a crisp aspect-matched luxury placeholder.
+ * Handles direct URLs, http->https normalization, and cloudName + publicId transforms.
  */
 export function resolveCloudinaryImageUrl(
   asset: Pick<CloudinaryMediaAsset, "publicId" | "url">,
   options: CloudinaryTransformOptions = {}
 ): string | null {
-  if (asset.url && asset.url.startsWith("https://res.cloudinary.com/")) {
-    return asset.url;
+  if (asset.url) {
+    const secureDirect = normalizeCloudinarySecureUrl(asset.url);
+    if (secureDirect) {
+      return secureDirect;
+    }
+  }
+
+  if (asset.publicId) {
+    const secureFromPublicId = normalizeCloudinarySecureUrl(asset.publicId);
+    if (secureFromPublicId) {
+      return secureFromPublicId;
+    }
   }
 
   const cloudName = getCloudinaryCloudName();
@@ -49,6 +81,6 @@ export function resolveCloudinaryImageUrl(
   if (options.crop) transforms.push(`c_${options.crop}`);
   if (options.gravity) transforms.push(`g_${options.gravity}`);
 
-  const cleanPublicId = asset.publicId.replace(/^\/+/, "");
-  return `https://res.cloudinary.com/${cloudName}/image/upload/${transforms.join(",")}/${cleanPublicId}`;
+  const cleanPublicId = extractPublicIdIfUrl(asset.publicId);
+  return `https://res.cloudinary.com/${encodeURIComponent(cloudName)}/image/upload/${transforms.join(",")}/${cleanPublicId}`;
 }
