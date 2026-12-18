@@ -602,7 +602,7 @@ export const TESTIMONIALS = [
     saree: "Pure Kanjivaram Silk Saree",
     rating: 5,
     quote:
-      "I am particular about genuine handloom Kanjivaram borders, and Parivartan exceeded expectations—from the muslin storage pouch to the crisp korvai weave.",
+      "I am particular about genuine handloom Kanjivaram borders, and Pariivartan exceeded expectations—from the muslin storage pouch to the crisp korvai weave.",
   },
   {
     id: "test-3",
@@ -617,14 +617,14 @@ export const TESTIMONIALS = [
 
 export const FAQS = [
   {
-    question: "Are Parivartan sarees pure silk and handwoven?",
+    question: "Are Pariivartan sarees pure silk and handwoven?",
     answer:
       "Yes. Our Banarasi, Kanjivaram, Paithani, Chanderi, and Maheshwari collections are sourced directly from master weaving clusters across Varanasi, Kanchipuram, Yeola, and Madhya Pradesh, with pure silk mark and weave authenticity notes included on every product.",
   },
   {
     question: "Do sarees include an unstitched blouse piece?",
     answer:
-      "All Parivartan sarees include a generous 0.8m to 1.0m matching or contrast unstitched blouse piece woven specifically to complement the saree border and pallu.",
+      "All Pariivartan sarees include a generous 0.8m to 1.0m matching or contrast unstitched blouse piece woven specifically to complement the saree border and pallu.",
   },
   {
     question: "How long does shipping take across India?",

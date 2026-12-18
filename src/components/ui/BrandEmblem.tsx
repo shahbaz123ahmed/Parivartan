@@ -1,61 +1,30 @@
 import React from "react";
+import Image from "next/image";
+import { cn } from "@/lib/utils";
 
-export function BrandLotusIcon({ className = "w-9 h-9" }: { className?: string }) {
+export function BrandLotusIcon({
+  className = "w-10 h-10",
+  badge = false,
+}: {
+  className?: string;
+  badge?: boolean;
+}) {
   return (
-    <svg
-      viewBox="0 0 64 48"
-      fill="none"
-      xmlns="http://www.w3.org/2000/svg"
-      className={className}
-      aria-hidden="true"
+    <span
+      className={cn(
+        "relative inline-flex items-center justify-center shrink-0 overflow-hidden",
+        badge && "bg-[#FFFBF0] rounded-sm p-1 border border-[#CCA888]/50",
+        className
+      )}
     >
-      {/* Center petal */}
-      <path
-        d="M32 6C27 14 25 22 32 34C39 22 37 14 32 6Z"
-        stroke="#CCA888"
-        strokeWidth="1.6"
-        fill="#CCA888"
-        fillOpacity="0.18"
+      <Image
+        src="/images/brand/pariivartan-logo.png"
+        alt="Pariivartan logo"
+        fill
+        sizes="64px"
+        className={cn("object-contain", badge && "p-0.5")}
       />
-      {/* Inner left & right petals */}
-      <path
-        d="M32 34C23 29 19 20 21 12C26 16 29 24 32 34Z"
-        stroke="#CCA888"
-        strokeWidth="1.5"
-        fill="#CCA888"
-        fillOpacity="0.12"
-      />
-      <path
-        d="M32 34C41 29 45 20 43 12C38 16 35 24 32 34Z"
-        stroke="#CCA888"
-        strokeWidth="1.5"
-        fill="#CCA888"
-        fillOpacity="0.12"
-      />
-      {/* Outer left & right petals */}
-      <path
-        d="M32 35C20 34 12 28 11 20C18 21 25 27 32 35Z"
-        stroke="#A57554"
-        strokeWidth="1.4"
-        fill="#CCA888"
-        fillOpacity="0.08"
-      />
-      <path
-        d="M32 35C44 34 52 28 53 20C46 21 39 27 32 35Z"
-        stroke="#A57554"
-        strokeWidth="1.4"
-        fill="#CCA888"
-        fillOpacity="0.08"
-      />
-      {/* Base flourish */}
-      <path
-        d="M16 38C22 41 42 41 48 38"
-        stroke="#CCA888"
-        strokeWidth="1.4"
-        strokeLinecap="round"
-      />
-      <circle cx="32" cy="40" r="1.5" fill="#CCA888" />
-    </svg>
+    </span>
   );
 }
 

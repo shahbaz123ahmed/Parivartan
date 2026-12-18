@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 import { PRODUCTS } from "@/data/catalog";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://parivartansarees.in";
+  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://pariivartansarees.in";
 
   const staticRoutes = [
     "",

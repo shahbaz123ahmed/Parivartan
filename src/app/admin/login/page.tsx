@@ -42,9 +42,9 @@ export default function AdminLoginPage() {
     <div className="min-h-screen bg-[#FBF4E8] flex items-center justify-center p-4">
       <div className="w-full max-w-md bg-[#FFFBF0] border border-[#CCA888] rounded-sm p-7 sm:p-8">
         <div className="text-center mb-6">
-          <BrandLotusIcon className="w-10 h-8 mx-auto mb-2" />
+          <BrandLotusIcon className="w-14 h-14 mx-auto mb-2" />
           <p className="text-[11px] uppercase tracking-[0.2em] text-[#A57554]">
-            Parivartan Atelier
+            Pariivartan Atelier
           </p>
           <h1 className="mt-1 font-serif text-3xl font-semibold text-[#240F07]">
             Admin Console Access

@@ -56,7 +56,7 @@ export default function LoginPage() {
     <div className="max-w-md mx-auto px-4 sm:px-6 py-12 sm:py-16">
       <div className="bg-[#FFFBF0] border border-[#CCA888]/60 rounded-sm p-7 sm:p-8">
         <div className="text-center mb-6">
-          <BrandLotusIcon className="w-10 h-8 mx-auto mb-2" />
+          <BrandLotusIcon className="w-14 h-14 mx-auto mb-2" />
           <h1 className="font-serif text-3xl font-semibold text-[#240F07]">
             Patron Sign In
           </h1>
@@ -110,7 +110,7 @@ export default function LoginPage() {
         </form>
 
         <p className="mt-5 text-center text-xs text-[#240F07]/75">
-          New to Parivartan?{" "}
+          New to Pariivartan?{" "}
           <Link href="/register" className="text-[#500E14] font-semibold hover:underline">
             Create an Account
           </Link>

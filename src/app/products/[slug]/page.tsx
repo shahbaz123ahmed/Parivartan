@@ -52,7 +52,7 @@ export default async function ProductDetailPage({
     image: primaryImageUrl ? [primaryImageUrl] : undefined,
     brand: {
       "@type": "Brand",
-      name: "Parivartan",
+      name: "Pariivartan",
     },
     offers: {
       "@type": "Offer",

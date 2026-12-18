@@ -81,9 +81,9 @@ export function AdminShell({
     return (
       <div className="min-h-screen bg-[#FBF4E8] flex items-center justify-center p-6">
         <div className="text-center space-y-2">
-          <BrandLotusIcon className="w-10 h-8 mx-auto" />
+          <BrandLotusIcon className="w-14 h-14 mx-auto" />
           <p className="text-sm text-[#240F07]/70">
-            Loading Parivartan Atelier Console...
+            Loading Pariivartan Atelier Console...
           </p>
         </div>
       </div>
@@ -95,10 +95,10 @@ export function AdminShell({
       {/* Brand */}
       <div className="px-5 py-5 border-b border-[#CCA888]/25 flex items-center justify-between">
         <Link href="/admin" className="flex items-center gap-2.5">
-          <BrandLotusIcon className="w-8 h-6" />
+          <BrandLotusIcon badge className="w-10 h-10" />
           <div>
             <p className="font-serif text-xl font-semibold text-[#FFFBF0] leading-none">
-              Parivartan
+              Pariivartan
             </p>
             <p className="text-[10px] uppercase tracking-[0.18em] text-[#CCA888] mt-1">
               Atelier Admin

@@ -4,7 +4,7 @@ import {
   OCCASIONS,
   PRODUCTS,
 } from "@/data/catalog";
-import { PRODUCT_MEDIA_MAP } from "@/config/media";
+import { CATEGORY_MEDIA, PRODUCT_MEDIA_MAP } from "@/config/media";
 import { createSupabaseServerClient } from "@/lib/supabase/server";
 import type {
   Category,
@@ -31,24 +31,32 @@ export async function getCategories(): Promise<Category[]> {
         .order("display_order", { ascending: true });
 
       if (!error && data && data.length > 0) {
-        return data.map((row) => ({
-          id: row.id,
-          slug: row.slug,
-          name: row.name,
-          shortName: row.short_name || row.name,
-          description: row.description || "",
-          displayOrder: row.display_order,
-          image: {
-            publicId: row.cloudinary_public_id || `parivartan/categories/${row.slug}`,
-            url: row.cloudinary_url || undefined,
-            alt: `${row.name} collection`,
-            width: 400,
-            height: 400,
-            placeholderTitle: row.short_name || row.name,
-            placeholderSubtitle: "400×400",
-            placeholderTone: "burgundy",
-          },
-        }));
+        return data.map((row) => {
+          const localMedia = CATEGORY_MEDIA[row.slug];
+          return {
+            id: row.id,
+            slug: row.slug,
+            name: row.name,
+            shortName: row.short_name || row.name,
+            description: row.description || "",
+            displayOrder: row.display_order,
+            image: localMedia
+              ? {
+                  ...localMedia,
+                  alt: localMedia.alt || `${row.name} collection`,
+                }
+              : {
+                  publicId: row.cloudinary_public_id || `parivartan/categories/${row.slug}`,
+                  url: row.cloudinary_url || undefined,
+                  alt: `${row.name} collection`,
+                  width: 1027,
+                  height: 1531,
+                  placeholderTitle: row.short_name || row.name,
+                  placeholderSubtitle: "1027×1531",
+                  placeholderTone: "burgundy",
+                },
+          };
+        });
       }
     }
   } catch {

@@ -14,12 +14,13 @@ Drop your image files into the matching paths below (recommended `.jpg`, or upda
 - `Handwoven Banarasi Legacy.jpg`
 
 ## 2. Shop by Category (`public/images/categories/`)
-- `bridal-sarees.jpg` (400×400)
-- `silk-sarees.jpg` (400×400)
-- `banarasi-sarees.jpg` (400×400)
-- `designer-sarees.jpg` (400×400)
-- `party-wear-sarees.jpg` (400×400)
-- `daily-wear-sarees.jpg` (400×400)
+Transparent-background Mughal-arch badge PNGs (1027×1531):
+- `bridal.png`
+- `silk.png`
+- `banarsi.png`
+- `designers.png`
+- `partywear.png`
+- `dailywearsaree.png`
 
 ## 3. Shop by Occasion (`public/images/occasions/`)
 - `wedding.jpg` (600×750)
@@ -30,7 +31,11 @@ Drop your image files into the matching paths below (recommended `.jpg`, or upda
 
 ## 4. Editorial & Brand (`public/images/editorial/` & `public/images/brand/`)
 - `editorial/step-into-tradition.jpg` (600×760)
-- `editorial/atelier-banner.jpg` (1440×600)
+- `editorial/handloom-spools.jpg` (2000×666)
+- `editorial/master-karigar-loom.jpg` (1774×887)
+- `editorial/varanasi-ghats.jpg` (1920×1080)
+- `editorial/banarasi-handloom-weaving.jpg` (1100×536)
+- `editorial/folded-banarasi-showcase.jpg` (1774×887)
 - `brand/about-heritage.jpg` (900×1100)
 
 ## 5. Instagram Gallery (`public/images/instagram/`)

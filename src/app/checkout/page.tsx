@@ -151,7 +151,7 @@ export default function CheckoutPage() {
         key: rzpData.keyId,
         amount: rzpData.amount,
         currency: rzpData.currency,
-        name: "Parivartan Sarees",
+        name: "Pariivartan Sarees",
         description: `Order ${orderData.orderNumber}`,
         order_id: rzpData.razorpayOrderId,
         prefill: {

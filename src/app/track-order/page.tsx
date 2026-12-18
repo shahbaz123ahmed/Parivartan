@@ -66,7 +66,7 @@ export default function TrackOrderPage() {
           Track Your Order
         </h1>
         <p className="mt-2 text-sm text-[#240F07]/75">
-          Enter your Parivartan order number and checkout email to view real-time weaving QC and dispatch status.
+          Enter your Pariivartan order number and checkout email to view real-time weaving QC and dispatch status.
         </p>
       </div>
 

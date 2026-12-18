@@ -46,8 +46,8 @@ export function HeroBanner() {
       aria-label="Featured Saree Collections"
       className="relative w-full bg-[#34070B] overflow-hidden"
     >
-      {/* Fixed responsive height container prevents layout shift during crossfades */}
-      <div className="relative w-full h-[230px] sm:h-[290px] md:h-[390px] lg:h-[450px] xl:h-[490px]">
+      {/* Fixed responsive height container sized to show a crisp cream line below the fold */}
+      <div className="relative w-full h-[236px] sm:h-[296px] md:h-[410px] lg:h-[calc(100dvh-114px)] lg:min-h-[428px] lg:max-h-[612px]">
         <AnimatePresence mode="sync" initial={true}>
           <motion.div
             key={current.id}

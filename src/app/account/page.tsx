@@ -55,7 +55,7 @@ export default function AccountPage() {
       <div className="border-b border-[#CCA888]/40 pb-4 mb-8 flex items-center justify-between flex-wrap gap-3">
         <div>
           <p className="text-xs uppercase tracking-[0.2em] text-[#A57554]">
-            Parivartan Patron Suite
+            Pariivartan Patron Suite
           </p>
           <h1 className="mt-1 font-serif text-3xl sm:text-4xl font-semibold text-[#240F07]">
             My Account
@@ -77,7 +77,7 @@ export default function AccountPage() {
         <div className="bg-[#FFFBF0] border border-[#CCA888]/50 rounded-sm p-8 text-center">
           <User className="w-10 h-10 text-[#A57554] mx-auto mb-3 stroke-[1.4]" />
           <h2 className="font-serif text-2xl font-semibold text-[#240F07]">
-            Sign in to Your Parivartan Account
+            Sign in to Your Pariivartan Account
           </h2>
           <p className="mt-2 text-sm text-[#240F07]/75 max-w-md mx-auto">
             {supabaseReady

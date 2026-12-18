@@ -8,7 +8,7 @@ import { EDITORIAL_BANNERS } from "@/config/media";
 export const metadata: Metadata = {
   title: "About Us",
   description:
-    "Discover the Parivartan heritage—partnering directly with master handloom weavers across Varanasi, Kanchipuram, Yeola, and Chanderi.",
+    "Discover the Pariivartan heritage—partnering directly with master handloom weavers across Varanasi, Kanchipuram, Yeola, and Chanderi.",
 };
 
 export default function AboutPage() {
@@ -32,10 +32,10 @@ export default function AboutPage() {
             Elegance Woven with Reverence for the Loom
           </h1>
           <p className="text-sm sm:text-base text-[#240F07]/85 leading-relaxed">
-            Parivartan was born from a simple conviction: a truly memorable saree carries the unhurried devotion of the hands that wove it. Working directly with generational karigar families in Varanasi, Kanchipuram, Yeola, Chanderi, and Maheshwar, we curate small-batch heirloom drapes crafted in pure mulberry silk, handspun linen, and authentic zari.
+            Pariivartan was born from a simple conviction: a truly memorable saree carries the unhurried devotion of the hands that wove it. Working directly with generational karigar families in Varanasi, Kanchipuram, Yeola, Chanderi, and Maheshwar, we curate small-batch heirloom drapes crafted in pure mulberry silk, handspun linen, and authentic zari.
           </p>
           <p className="text-sm sm:text-base text-[#240F07]/85 leading-relaxed">
-            Each Parivartan saree passes a 14-point loom inspection, is finished with hand-knotted pallu tassels, and arrives nestled in unbleached cotton muslin so it remains luminous for decades.
+            Each Pariivartan saree passes a 14-point loom inspection, is finished with hand-knotted pallu tassels, and arrives nestled in unbleached cotton muslin so it remains luminous for decades.
           </p>
 
           <div className="pt-2">
@@ -52,7 +52,7 @@ export default function AboutPage() {
 
       {/* Three Pillars */}
       <section className="mt-16 pt-12 border-t border-[#CCA888]/40">
-        <OrnamentalDivider title="The Parivartan Promise" />
+        <OrnamentalDivider title="The Pariivartan Promise" />
         <div className="mt-8 grid grid-cols-1 md:grid-cols-3 gap-6">
           {[
             {

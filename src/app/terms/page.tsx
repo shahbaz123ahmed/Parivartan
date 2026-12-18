@@ -17,7 +17,7 @@ export default function TermsPage() {
           1. Handloom Craftsmanship &amp; Subtle Variations
         </h2>
         <p>
-          Every pure silk and handloom saree at Parivartan is woven by skilled artisans. Gentle irregularities in slubs, zari tension, or dye tones are natural hallmarks of authentic handweaving rather than defects.
+          Every pure silk and handloom saree at Pariivartan is woven by skilled artisans. Gentle irregularities in slubs, zari tension, or dye tones are natural hallmarks of authentic handweaving rather than defects.
         </p>
       </section>
       <section>
@@ -33,7 +33,7 @@ export default function TermsPage() {
           3. Intellectual Property
         </h2>
         <p>
-          All photography, editorial copy, motifs, and brand marks on Parivartan Sarees belong exclusively to Parivartan and may not be reproduced without prior written consent.
+          All photography, editorial copy, motifs, and brand marks on Pariivartan Sarees belong exclusively to Pariivartan and may not be reproduced without prior written consent.
         </p>
       </section>
     </PolicyShell>

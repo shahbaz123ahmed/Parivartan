@@ -157,8 +157,9 @@ export function LuxuryImage({
       />
       <div className="relative z-10 flex flex-col items-center justify-center px-3 py-2">
         <BrandLotusIcon
+          badge
           className={cn(
-            compactPlaceholder ? "w-6 h-6 mb-1 opacity-85" : "w-9 h-9 mb-1.5 opacity-90"
+            compactPlaceholder ? "w-8 h-8 mb-1 opacity-95" : "w-11 h-11 mb-2 opacity-95"
           )}
         />
         <span
@@ -168,7 +169,7 @@ export function LuxuryImage({
             tone.text
           )}
         >
-          {asset.placeholderTitle || "Parivartan Handloom"}
+          {asset.placeholderTitle || "Pariivartan Handloom"}
         </span>
         {!compactPlaceholder && (
           <span
@@ -177,7 +178,7 @@ export function LuxuryImage({
               tone.accent
             )}
           >
-            Parivartan Atelier
+            Pariivartan Atelier
           </span>
         )}
       </div>

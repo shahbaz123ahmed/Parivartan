@@ -31,7 +31,7 @@ export function BestSellersSection({ products }: { products: Product[] }) {
             <FloralCornerMotif className="absolute -left-6 -bottom-6 w-28 h-28 opacity-55 pointer-events-none" />
 
             <div className="relative z-10">
-              <BrandLotusIcon className="w-8 h-6 mb-3" />
+              <BrandLotusIcon badge className="w-10 h-10 mb-3" />
               <h3 className="font-serif text-2xl sm:text-[26px] font-semibold leading-tight text-[#FFFBF0]">
                 Step into Tradition
               </h3>

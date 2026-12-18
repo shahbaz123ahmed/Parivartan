@@ -20,11 +20,11 @@ const lato = Lato({
 
 export const metadata: Metadata = {
   title: {
-    default: "Parivartan | Luxury Handloom & Bridal Sarees",
-    template: "%s | Parivartan Sarees",
+    default: "Pariivartan | Luxury Handloom & Bridal Sarees",
+    template: "%s | Pariivartan Sarees",
   },
   description:
-    "Discover Parivartan's heirloom Banarasi Katan, Pure Kanjivaram, Paithani, Designer Organza, and Daily Wear sarees crafted by India's master weavers.",
+    "Discover Pariivartan's heirloom Banarasi Katan, Pure Kanjivaram, Paithani, Designer Organza, and Daily Wear sarees crafted by India's master weavers.",
   keywords: [
     "luxury indian sarees",
     "banarasi silk saree",
@@ -40,8 +40,15 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${cormorant.variable} ${lato.variable}`}>
-      <body className="min-h-screen flex flex-col bg-[#FBF4E8] text-[#240F07] antialiased">
+    <html
+      lang="en"
+      suppressHydrationWarning
+      className={`${cormorant.variable} ${lato.variable}`}
+    >
+      <body
+        suppressHydrationWarning
+        className="min-h-screen flex flex-col bg-[#FBF4E8] text-[#240F07] antialiased"
+      >
         <StoreProvider>
           <StorefrontChrome>{children}</StorefrontChrome>
         </StoreProvider>

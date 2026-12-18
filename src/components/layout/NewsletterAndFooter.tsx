@@ -32,7 +32,7 @@ export function NewsletterAndFooter() {
       }
       setStatus("success");
       setMessage(
-        data.message || "Welcome to the Parivartan Family. Watch your inbox for curated weaves."
+        data.message || "Welcome to the Pariivartan Family. Watch your inbox for curated weaves."
       );
       setEmail("");
     } catch {
@@ -50,7 +50,7 @@ export function NewsletterAndFooter() {
 
         <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 py-8 md:py-10 flex flex-col lg:flex-row items-center justify-between gap-6">
           <div className="flex items-center gap-4 text-center lg:text-left">
-            <BrandLotusIcon className="hidden sm:block w-12 h-10 shrink-0" />
+            <BrandLotusIcon badge className="hidden sm:inline-flex w-12 h-12 shrink-0" />
             <div>
               <h2 className="font-serif text-2xl sm:text-3xl font-semibold text-[#FFFBF0] tracking-wide">
                 Join Our Exclusive Family
@@ -103,10 +103,10 @@ export function NewsletterAndFooter() {
           {/* Brand Column */}
           <div>
             <div className="flex items-center gap-2.5">
-              <BrandLotusIcon className="w-9 h-7" />
+              <BrandLotusIcon badge className="w-11 h-11" />
               <div>
                 <p className="font-serif text-2xl font-semibold text-[#FFFBF0]">
-                  Parivartan
+                  Pariivartan
                 </p>
                 <p className="text-[10px] tracking-[0.16em] uppercase text-[#CCA888]">
                   Elegance in Every Drape
@@ -129,7 +129,7 @@ export function NewsletterAndFooter() {
               </p>
               <p className="flex items-center gap-2">
                 <Mail className="w-3.5 h-3.5 text-[#CCA888] shrink-0" />
-                <span>concierge@parivartansarees.in</span>
+                <span>concierge@pariivartansarees.in</span>
               </p>
             </div>
           </div>
@@ -246,7 +246,7 @@ export function NewsletterAndFooter() {
                 className="inline-flex items-center gap-2 text-xs text-[#FAEAD9] hover:text-[#CCA888] border border-[#CCA888]/35 px-3 py-1.5 rounded-sm transition-colors"
               >
                 <Instagram className="w-3.5 h-3.5 text-[#CCA888]" />
-                @parivartansarees
+                @pariivartansarees
               </a>
             </div>
           </div>
@@ -255,7 +255,7 @@ export function NewsletterAndFooter() {
         {/* Bottom bar with payment badges */}
         <div className="border-t border-[#CCA888]/20 bg-[#2E060A]">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 py-4 flex flex-col sm:flex-row items-center justify-between gap-3 text-[11px] text-[#FAEAD9]/70">
-            <p>© {new Date().getFullYear()} Parivartan Sarees. Crafted with Indian Handloom Pride.</p>
+            <p>© {new Date().getFullYear()} Pariivartan Sarees. Crafted with Indian Handloom Pride.</p>
             <div className="flex items-center flex-wrap gap-2">
               <span className="text-[#CCA888] mr-1">Trusted Payments:</span>
               {["UPI", "Visa", "Mastercard", "RuPay", "Razorpay"].map((method) => (

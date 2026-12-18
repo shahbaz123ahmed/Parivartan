@@ -15,7 +15,7 @@ export default async function OrderConfirmationPage({
           <>
             <CheckCircle2 className="w-12 h-12 text-[#3C6A36] mx-auto mb-3" />
             <p className="text-xs uppercase tracking-[0.2em] text-[#A57554]">
-              Parivartan Atelier Confirmation
+              Pariivartan Atelier Confirmation
             </p>
             <h1 className="mt-1 font-serif text-3xl sm:text-4xl font-semibold text-[#240F07]">
               Thank You for Your Order

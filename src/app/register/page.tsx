@@ -68,12 +68,12 @@ export default function RegisterPage() {
     <div className="max-w-md mx-auto px-4 sm:px-6 py-12 sm:py-16">
       <div className="bg-[#FFFBF0] border border-[#CCA888]/60 rounded-sm p-7 sm:p-8">
         <div className="text-center mb-6">
-          <BrandLotusIcon className="w-10 h-8 mx-auto mb-2" />
+          <BrandLotusIcon className="w-14 h-14 mx-auto mb-2" />
           <h1 className="font-serif text-3xl font-semibold text-[#240F07]">
             Create Patron Account
           </h1>
           <p className="mt-1 text-xs sm:text-sm text-[#240F07]/70">
-            Join the Parivartan Family for effortless trousseau curation
+            Join the Pariivartan Family for effortless trousseau curation
           </p>
         </div>
 

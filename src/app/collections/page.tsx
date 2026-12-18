@@ -8,7 +8,7 @@ export const dynamic = "force-dynamic";
 export const metadata: Metadata = {
   title: "Collections",
   description:
-    "Explore Parivartan's luxury collection of Banarasi, Kanjivaram, Bridal, Designer Organza, Party Wear, and Daily Wear sarees.",
+    "Explore Pariivartan's luxury collection of Banarasi, Kanjivaram, Bridal, Designer Organza, Party Wear, and Daily Wear sarees.",
 };
 
 export default async function CollectionsPage() {

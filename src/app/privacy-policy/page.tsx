@@ -17,7 +17,7 @@ export default function PrivacyPolicyPage() {
           1. Information We Collect
         </h2>
         <p>
-          When you browse Parivartan Sarees, create an account, or place an order, we collect only the details needed to fulfill your purchase and personalise your experience: your name, email address, mobile number, delivery addresses, and order history.
+          When you browse Pariivartan Sarees, create an account, or place an order, we collect only the details needed to fulfill your purchase and personalise your experience: your name, email address, mobile number, delivery addresses, and order history.
         </p>
       </section>
       <section>
@@ -25,7 +25,7 @@ export default function PrivacyPolicyPage() {
           2. Payments &amp; Security
         </h2>
         <p>
-          Online payments are processed through Razorpay over encrypted TLS connections with server-side cryptographic signature verification. Parivartan never stores raw credit/debit card numbers or UPI PINs on our servers.
+          Online payments are processed through Razorpay over encrypted TLS connections with server-side cryptographic signature verification. Pariivartan never stores raw credit/debit card numbers or UPI PINs on our servers.
         </p>
       </section>
       <section>
@@ -35,7 +35,7 @@ export default function PrivacyPolicyPage() {
         <p>
           We never sell or rent your personal information. To request access, correction, or deletion of your account data, write to{" "}
           <span className="text-[#500E14] font-medium">
-            concierge@parivartansarees.in
+            concierge@pariivartansarees.in
           </span>
           .
         </p>

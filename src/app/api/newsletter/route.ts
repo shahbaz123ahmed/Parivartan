@@ -36,7 +36,7 @@ export async function POST(req: Request) {
     return NextResponse.json({
       success: true,
       message:
-        "Thank you for joining the Parivartan Family. You will receive early access to upcoming weaves.",
+        "Thank you for joining the Pariivartan Family. You will receive early access to upcoming weaves.",
     });
   } catch {
     return NextResponse.json({ error: "Invalid request payload." }, { status: 400 });

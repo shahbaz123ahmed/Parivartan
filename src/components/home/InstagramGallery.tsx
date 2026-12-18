@@ -10,7 +10,7 @@ export function InstagramGallery() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
         <OrnamentalDivider
           title="Draped in Tradition"
-          subtitle="Follow @parivartansarees for bridal trousseau styling and weave stories"
+          subtitle="Follow @pariivartansarees for bridal trousseau styling and weave stories"
         />
 
         <div className="mt-8 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3 sm:gap-4">

@@ -52,7 +52,7 @@ export default function ContactPage() {
         <div className="lg:col-span-5 bg-[#500E14] text-[#FFFBF0] rounded-sm p-7 sm:p-8 space-y-6 h-fit">
           <div>
             <h2 className="font-serif text-2xl font-semibold text-[#FFFBF0]">
-              Parivartan Heritage Flagship
+              Pariivartan Heritage Flagship
             </h2>
             <p className="mt-1 text-xs text-[#FAEAD9]/80">
               Private bridal styling appointments available upon request.
@@ -72,7 +72,7 @@ export default function ContactPage() {
             </div>
             <div className="flex items-start gap-3">
               <Mail className="w-4 h-4 text-[#CCA888] shrink-0 mt-1" />
-              <p>concierge@parivartansarees.in</p>
+              <p>concierge@pariivartansarees.in</p>
             </div>
             <div className="flex items-start gap-3">
               <Clock className="w-4 h-4 text-[#CCA888] shrink-0 mt-1" />
@@ -90,7 +90,7 @@ export default function ContactPage() {
                 Message Received
               </h2>
               <p className="text-sm text-[#240F07]/75 max-w-md mx-auto">
-                Thank you for reaching out. A Parivartan concierge specialist will respond within one business day.
+                Thank you for reaching out. A Pariivartan concierge specialist will respond within one business day.
               </p>
               <button
                 type="button"

@@ -5,7 +5,7 @@ import { BrandLotusIcon } from "@/components/ui/BrandEmblem";
 export default function NotFound() {
   return (
     <div className="max-w-2xl mx-auto px-4 sm:px-6 py-20 text-center">
-      <BrandLotusIcon className="w-12 h-10 mx-auto mb-3" />
+      <BrandLotusIcon className="w-14 h-14 mx-auto mb-3" />
       <p className="text-xs uppercase tracking-[0.2em] text-[#A57554]">
         Page Not Found
       </p>

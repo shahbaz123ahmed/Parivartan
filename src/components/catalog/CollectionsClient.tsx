@@ -743,7 +743,7 @@ export function CollectionsClient({
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
           <div>
             <p className="text-[11px] uppercase tracking-[0.2em] text-[#A57554] font-medium">
-              Parivartan Handloom Archive
+              Pariivartan Handloom Archive
             </p>
             <h1 className="mt-1 font-serif text-3xl sm:text-4xl font-semibold text-[#240F07] leading-tight">
               {activeCategoryName}
@@ -856,7 +856,7 @@ export function CollectionsClient({
                 No sarees match your selected filters
               </p>
               <p className="mt-2 text-sm text-[#240F07]/70 max-w-md mx-auto">
-                Remove a filter chip or reset all filters to browse the full Parivartan collection.
+                Remove a filter chip or reset all filters to browse the full Pariivartan collection.
               </p>
               <button
                 type="button"

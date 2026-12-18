@@ -100,7 +100,7 @@ const CATEGORY_PREVIEW_MAP: Record<string, NavPreviewAsset> = {
   "all-sarees": {
     src: HERO_PREVIEWS.bridalPortrait,
     label: "All Sarees",
-    caption: "Complete Parivartan Archive",
+    caption: "Complete Pariivartan Archive",
   },
 };
 
@@ -247,12 +247,12 @@ export function Navbar() {
         <Link
           href="/"
           className="flex items-center gap-2.5 group shrink-0"
-          aria-label="Parivartan Home"
+          aria-label="Pariivartan Home"
         >
-          <BrandLotusIcon className="w-9 h-7 md:w-11 md:h-8 transition-transform duration-300 group-hover:scale-105" />
+          <BrandLotusIcon className="w-10 h-10 md:w-12 md:h-12 transition-transform duration-300 group-hover:scale-105" />
           <div className="flex flex-col leading-none">
             <span className="font-serif text-xl md:text-2xl font-semibold tracking-wide text-[#240F07]">
-              Parivartan
+              Pariivartan
             </span>
             <span className="hidden sm:block text-[10px] tracking-[0.14em] text-[#A57554] mt-0.5">
               Elegance in Every Drape
@@ -751,9 +751,9 @@ export function Navbar() {
             >
               <div className="px-5 py-4 border-b border-[#CCA888]/40 flex items-center justify-between bg-[#FAEAD9]">
                 <div className="flex items-center gap-2">
-                  <BrandLotusIcon className="w-7 h-6" />
+                  <BrandLotusIcon className="w-8 h-8" />
                   <span className="font-serif text-xl font-semibold text-[#240F07]">
-                    Parivartan
+                    Pariivartan
                   </span>
                 </div>
                 <button

@@ -50,3 +50,24 @@ h1, h2, h3, h4, .font-serif-display {
   background-color: #500E14;
   color: #FFFBF0;
 }
+
+/* Mobile right-to-left continuous float marquee */
+@keyframes marquee-rtl {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-marquee-rtl {
+  animation: marquee-rtl 26s linear infinite;
+  will-change: transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee-rtl {
+    animation: none;
+  }
+}
